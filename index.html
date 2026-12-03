@@ -397,6 +397,11 @@
   .card.nucleo-sede-card .avatar.sede-avatar svg{width:18px;height:18px;color:#fff;}
   .card.nucleo-sede-card .card-body{background:var(--paper);}
   .card.nucleo-sede-card .info-row .lbl{min-width:140px;}
+  @media (max-width:680px){
+    .card.nucleo-sede-card .info-row{flex-wrap:wrap;align-items:flex-start;row-gap:2px;}
+    .card.nucleo-sede-card .info-row .lbl{min-width:0;flex:1 1 calc(100% - 28px);}
+    .card.nucleo-sede-card .info-row .val{flex:1 1 100%;padding-left:25px;}
+  }
 
   .empty-state{
     text-align:center;padding:60px 20px;color:var(--ink-soft);
